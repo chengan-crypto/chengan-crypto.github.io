@@ -1,1 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Physics undergraduate interested in data analysis, technology and problem-solving.">
+  <title>Shihong Chen | Physics & Data</title>
+  <style>
+    :root { color-scheme: light; --ink:#172323; --muted:#5d6a68; --paper:#f7f8f4; --card:#fff; --line:#dce3dc; --accent:#087e72; --soft:#e8f2ee; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color:var(--accent); text-underline-offset:3px; }
+    a:focus-visible { outline:3px solid #e3a83b; outline-offset:3px; }
+    .wrap { width:min(920px, calc(100% - 40px)); margin:auto; }
+    header { padding:26px 0; border-bottom:1px solid var(--line); }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { color:var(--ink); font-weight:750; text-decoration:none; letter-spacing:.02em; }
+    .nav-links { display:flex; gap:22px; flex-wrap:wrap; }
+    .nav-links a { color:var(--muted); text-decoration:none; font-size:.92rem; }
+    .hero { padding:92px 0 76px; }
+    .eyebrow { color:var(--accent); font-size:.78rem; font-weight:750; letter-spacing:.14em; text-transform:uppercase; }
+    h1 { max-width:740px; margin:14px 0 18px; font-size:clamp(2.7rem, 8vw, 5.25rem); line-height:1.02; letter-spacing:-.055em; }
+    .hero p { max-width:650px; color:var(--muted); font-size:1.15rem; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .button { display:inline-block; padding:10px 16px; border:1px solid var(--accent); border-radius:7px; background:var(--accent); color:white; font-weight:650; text-decoration:none; }
+    .button.secondary { background:transparent; color:var(--accent); }
+    section { padding:34px 0; }
+    .section-title { display:flex; align-items:baseline; gap:14px; margin-bottom:20px; }
+    .section-title h2 { margin:0; font-size:1.65rem; letter-spacing:-.03em; }
+    .section-title span { color:var(--muted); font-size:.9rem; }
+    .about { max-width:720px; color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; }
+    .card { padding:22px; border:1px solid var(--line); border-radius:10px; background:var(--card); }
+    .card h3 { margin:0 0 8px; font-size:1.12rem; }
+    .card p { margin:0 0 16px; color:var(--muted); }
+    .tags { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px; padding:0; list-style:none; }
+    .tags li { padding:3px 9px; border-radius:99px; background:var(--soft); color:#27665d; font-size:.8rem; }
+    .skills { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+    .skill { padding:17px; border-left:3px solid var(--accent); background:#fff; }
+    .skill strong { display:block; margin-bottom:4px; }
+    .skill span { color:var(--muted); font-size:.92rem; }
+    .interests { color:var(--muted); }
+    footer { margin-top:42px; padding:24px 0 38px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+    @media (max-width:640px) { .wrap { width:min(100% - 30px, 920px); } .hero { padding:66px 0 52px; } .cards,.skills { grid-template-columns:1fr; } .nav-links { gap:12px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">SHIHONG CHEN</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="home">
+      <div class="eyebrow">Physics Undergraduate · University of Manchester</div>
+      <h1>Curious about how the world works.</h1>
+      <p>I study physics and enjoy using mathematics, data and code to investigate problems and make sense of unexpected results.</p>
+      <div class="actions">
+        <a class="button" href="#projects">Explore my projects</a>
+        <a class="button secondary" href="https://github.com/your-username">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-title"><h2>About</h2><span>A little about what I do</span></div>
+      <p class="about">I am a first-year Physics undergraduate at the University of Manchester, expected to graduate in 2029. My coursework has introduced me to experimental data analysis, uncertainty, mathematical modelling and digital logic. I am interested in how technology and reliable information support complex systems.</p>
+    </section>
+
+    <section id="projects">
+      <div class="section-title"><h2>Selected projects</h2><span>Coursework and independent work</span></div>
+      <div class="cards">
+        <article class="card">
+          <h3>Experimental Data Analysis</h3>
+          <p>Python scripts to process raw experimental data, calculate best-fit results and examine uncertainty.</p>
+          <ul class="tags"><li>Python</li><li>NumPy</li><li>Matplotlib</li><li>Data analysis</li></ul>
+          <a href="https://github.com/your-username/your-repository">View repository →</a>
+        </article>
+        <article class="card">
+          <h3>Digital Logic Circuit</h3>
+          <p>Built logic circuits with NAND gates and used step-by-step testing to trace and correct an unexpected output.</p>
+          <ul class="tags"><li>Boolean algebra</li><li>Logic circuits</li><li>Troubleshooting</li></ul>
+          <span>Course project</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-title"><h2>Skills</h2><span>Developed through coursework</span></div>
+      <div class="skills">
+        <div class="skill"><strong>Programming</strong><span>Python · NumPy · Matplotlib</span></div>
+        <div class="skill"><strong>Data analysis</strong><span>Best-fit analysis · Uncertainty · Data visualisation</span></div>
+        <div class="skill"><strong>Working style</strong><span>Analytical thinking · Careful troubleshooting · Team coordination</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title"><h2>Beyond physics</h2></div>
+      <p class="interests">I enjoy reading across science, economics and literature, writing fiction, and going to the gym.</p>
+    </section>
+
+    <section id="contact">
+      <div class="section-title"><h2>Contact</h2><span>Let’s connect</span></div>
+      <p><a href="mailto:your.email@example.com">your.email@example.com</a> · <a href="https://www.linkedin.com/in/your-linkedin/">LinkedIn</a> · <a href="https://github.com/your-username">GitHub</a></p>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 Shihong Chen · Built with HTML and CSS</div></footer>
+</body>
+</html>
 
